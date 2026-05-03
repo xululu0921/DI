@@ -1,0 +1,14 @@
+D:\Poj\DI\DIContainer\bin\Debug\net8.0\DIContainer.exe
+D:\Poj\DI\DIContainer\bin\Debug\net8.0\DIContainer.deps.json
+D:\Poj\DI\DIContainer\bin\Debug\net8.0\DIContainer.runtimeconfig.json
+D:\Poj\DI\DIContainer\bin\Debug\net8.0\DIContainer.dll
+D:\Poj\DI\DIContainer\bin\Debug\net8.0\DIContainer.pdb
+D:\Poj\DI\DIContainer\obj\Debug\net8.0\DIContainer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Poj\DI\DIContainer\obj\Debug\net8.0\DIContainer.AssemblyInfoInputs.cache
+D:\Poj\DI\DIContainer\obj\Debug\net8.0\DIContainer.AssemblyInfo.cs
+D:\Poj\DI\DIContainer\obj\Debug\net8.0\DIContainer.csproj.CoreCompileInputs.cache
+D:\Poj\DI\DIContainer\obj\Debug\net8.0\DIContainer.dll
+D:\Poj\DI\DIContainer\obj\Debug\net8.0\refint\DIContainer.dll
+D:\Poj\DI\DIContainer\obj\Debug\net8.0\DIContainer.pdb
+D:\Poj\DI\DIContainer\obj\Debug\net8.0\DIContainer.genruntimeconfig.cache
+D:\Poj\DI\DIContainer\obj\Debug\net8.0\ref\DIContainer.dll
